@@ -1,0 +1,55 @@
+  /* Basic page styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Container for the cards */
+        .card-container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            flex-wrap: wrap; 
+            justify-content: center;
+        }
+
+        /* Individual card styling */
+        .card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 25px;
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Card Header */
+        .card h2 {
+            color: #1a4a9e; 
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        /* Card Content Text */
+        .card p {
+            color: #333;
+            line-height: 1.5;
+            margin: 0;
+            font-size: 1.05rem;
+        }
+
+        /* Link/Button styling */
+        .card a {
+            color: #c0392b; 
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: auto; 
+        }
